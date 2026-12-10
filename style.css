@@ -14,7 +14,8 @@ line-height:1.6;
 nav{
 position:fixed;
 width:100%;
-background:#000;
+background:rgba(0,0,0,.6);
+backdrop-filter:blur(8px);
 display:flex;
 justify-content:space-between;
 padding:20px 50px;
