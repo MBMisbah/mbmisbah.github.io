@@ -68,9 +68,7 @@ font-size:1.2rem;
 }
 
 section{
-max-width:1200px;
-margin:auto;
-padding:80px 40px;
+padding:100px 10%;
 }
 
 h2{
@@ -168,22 +166,4 @@ right:40px;
 font-size:50px;
 cursor:pointer;
 color:white;
-}
-#about ul{
-margin-top:15px;
-padding-left:20px;
-}
-#about p{
-max-width:800px;
-}
-#contact p{
-margin-bottom:10px;
-}
-#about h3{
-margin-top:50px;
-margin-bottom:20px;
-}
-
-#about ul{
-padding-left:20px;
 }
