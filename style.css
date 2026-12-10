@@ -95,8 +95,14 @@ column-gap:15px;
 width:100%;
 margin-bottom:15px;
 display:block;
+cursor:pointer;
+transition:0.3s ease;
 }
 
+.gallery img:hover{
+transform:scale(1.02);
+opacity:.9;
+}
 @media(max-width:768px){
 
 .gallery{
