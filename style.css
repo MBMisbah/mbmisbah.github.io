@@ -1,5 +1,101 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
 body{
-    background:#000;
-    color:white;
-    font-family:Arial, sans-serif;
+font-family:Arial,sans-serif;
+background:#000;
+color:#fff;
+line-height:1.6;
+}
+
+nav{
+position:fixed;
+width:100%;
+background:#000;
+display:flex;
+justify-content:space-between;
+padding:20px 50px;
+z-index:1000;
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:5rem;
+letter-spacing:5px;
+}
+
+.hero p{
+margin-top:20px;
+font-size:1.2rem;
+}
+
+section{
+padding:100px 10%;
+}
+
+h2{
+margin-bottom:40px;
+font-size:2rem;
+}
+
+.project-grid{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.project{
+background:#111;
+padding:25px;
+border:1px solid #222;
+}
+
+.gallery{
+column-count:3;
+column-gap:15px;
+}
+
+.gallery img{
+width:100%;
+margin-bottom:15px;
+display:block;
+}
+
+@media(max-width:768px){
+
+.gallery{
+column-count:1;
+}
+
+.hero h1{
+font-size:2.5rem;
+}
+
+nav{
+padding:20px;
+flex-direction:column;
+gap:15px;
+}
 }
