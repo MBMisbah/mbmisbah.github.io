@@ -1,39 +1,49 @@
-const images =
-document.querySelectorAll('.gallery img');
+const images = document.querySelectorAll(
+    '.gallery img, .project-gallery img'
+);
 
-const lightbox =
-document.getElementById('lightbox');
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightbox-img');
+const closeBtn = document.getElementById('close');
 
-const lightboxImg =
-document.getElementById('lightbox-img');
+if (lightbox && lightboxImg && closeBtn) {
 
-const closeBtn =
-document.getElementById('close');
+    function closeLightbox() {
+        lightbox.style.display = 'none';
+        lightboxImg.removeAttribute('src');
+        document.body.style.overflow = '';
+    }
 
-images.forEach(img=>{
+    images.forEach(img => {
 
-img.addEventListener('click',()=>{
+        img.addEventListener('click', () => {
 
-lightbox.style.display='flex';
+            lightboxImg.src = img.src;
+            lightboxImg.alt = img.alt || 'Photograph';
 
-lightboxImg.src=img.src;
+            lightbox.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
 
-});
+        });
 
-});
+    });
 
-closeBtn.addEventListener('click',()=>{
+    closeBtn.addEventListener('click', closeLightbox);
 
-lightbox.style.display='none';
+    lightbox.addEventListener('click', e => {
 
-});
+        if (e.target === lightbox) {
+            closeLightbox();
+        }
 
-lightbox.addEventListener('click',(e)=>{
+    });
 
-if(e.target===lightbox){
+    document.addEventListener('keydown', e => {
 
-lightbox.style.display='none';
+        if (e.key === 'Escape') {
+            closeLightbox();
+        }
+
+    });
 
 }
-
-});
