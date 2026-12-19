@@ -134,7 +134,6 @@ opacity:0.7;
     .gallery{
         grid-template-columns:1fr;
     }
-}
 
 .hero h1{
 font-size:2.5rem;
@@ -290,3 +289,9 @@ color:white;
         gap:35px;
     }
 }
+
+/* Project captions and reliably hidden viewer */
+#lightbox[hidden] { display: none !important; }
+.project-gallery figure { margin: 0 auto; text-align: center; }
+.project-gallery figure img { width: auto; max-width: 100%; height: auto; margin: 0 auto; }
+.project-gallery figcaption { margin: 12px auto 0; color: #999; font-size: 13px; font-style: italic; text-align: center; }
