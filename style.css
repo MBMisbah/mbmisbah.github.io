@@ -67,8 +67,11 @@ margin-top:20px;
 font-size:1.2rem;
 }
 
-section{
-padding:100px 10%;
+section:not(.hero):not(.project-page){
+    width:100%;
+    max-width:1400px;
+    margin:0 auto;
+    padding:80px 40px;
 }
 
 h2{
@@ -167,11 +170,7 @@ font-size:50px;
 cursor:pointer;
 color:white;
 }
-#about,
-#equipment,
-#contact {
-    padding: 100px 10%;
-}
+
 
 #equipment ul {
     padding-left: 20px;
@@ -197,4 +196,24 @@ color:white;
 .project-page p{
     margin-bottom:50px;
     max-width:800px;
+}
+
+#about p{
+    max-width:850px;
+    margin-bottom:15px;
+}
+
+#equipment ul{
+    padding-left:20px;
+    max-width:850px;
+}
+
+#contact p{
+    margin-bottom:12px;
+}
+
+@media(max-width:768px){
+    section:not(.hero):not(.project-page){
+        padding:65px 20px;
+    }
 }
