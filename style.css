@@ -219,3 +219,89 @@ color:white;
         padding:65px 20px;
     }
 }
+
+.project-page{
+    max-width:1200px;
+    margin:0 auto;
+    padding:120px 40px 60px;
+}
+
+.back-link{
+    color:#aaa;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.project-header{
+    text-align:center;
+    padding:100px 0 70px;
+}
+
+.project-label{
+    font-size:12px;
+    letter-spacing:3px;
+    color:#999;
+    margin-bottom:25px;
+}
+
+.project-header h1{
+    font-size:clamp(2.5rem,6vw,5rem);
+    margin-bottom:20px;
+}
+
+.project-subtitle{
+    font-size:1.2rem;
+    color:#bbb;
+}
+
+.project-intro{
+    max-width:700px;
+    margin:60px auto 0;
+    text-align:left;
+    line-height:1.9;
+    white-space:pre-line;
+}
+
+.project-gallery{
+    display:flex;
+    flex-direction:column;
+    gap:60px;
+}
+
+.project-gallery figure{
+    margin:0;
+}
+
+.project-gallery img{
+    display:block;
+    width:100%;
+    height:auto;
+    max-height:850px;
+    object-fit:contain;
+    cursor:pointer;
+}
+
+.project-footer{
+    text-align:center;
+    padding:100px 0 40px;
+}
+
+.project-footer a{
+    display:inline-block;
+    margin-top:25px;
+    color:white;
+}
+
+@media(max-width:768px){
+    .project-page{
+        padding:90px 20px 40px;
+    }
+
+    .project-header{
+        padding:60px 0 40px;
+    }
+
+    .project-gallery{
+        gap:35px;
+    }
+}
